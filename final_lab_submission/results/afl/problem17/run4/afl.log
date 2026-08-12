@@ -1,0 +1,87 @@
+[0;36mafl-fuzz [1;97m2.52b[0m by <lcamtuf@google.com>
+[1;92m[+] [0mLooks like we're not running on a tty, so I'll be a bit less verbose.[0m
+[1;92m[+] [0mYou have 12 CPU cores and 2 runnable tasks (utilization: 17%).[0m
+[1;92m[+] [0mTry parallel jobs - see docs/parallel_fuzzing.txt.[0m
+[1;93m[!] [1;97mWARNING: [0mNot binding to a CPU core (AFL_NO_AFFINITY set).[0m
+[1;94m[*] [0mChecking core_pattern...[0m
+
+[1;91m[-] [0mHmm, your system is configured to send core dump notifications to an
+    external utility. This will cause issues: there will be an extended delay
+    between stumbling upon a crash and having this information relayed to the
+    fuzzer via the standard waitpid() API.
+
+    To avoid having crashes misinterpreted as timeouts, please log in as root
+    and temporarily modify /proc/sys/kernel/core_pattern, like so:
+
+    echo core >/proc/sys/kernel/core_pattern
+[1;94m[*] [0mSetting up output directories...[0m
+[1;92m[+] [0mOutput directory exists but deemed OK to reuse.[0m
+[1;94m[*] [0mDeleting old session data...[0m
+[1;92m[+] [0mOutput dir cleanup successful.[0m
+[1;94m[*] [0mScanning '/results/afl/problem17/run4/tests'...[0m
+[1;92m[+] [0mNo auto-generated dictionary tokens to reuse.[0m
+[1;94m[*] [0mCreating hard links for all input files...[0m
+[1;94m[*] [0mValidating target binary...[0m
+[1;94m[*] [0mAttempting dry run with 'id:000000,orig:seed_1.txt'...[0m
+[1;94m[*] [0mSpinning up the fork server...[0m
+[1;92m[+] [0mAll right - fork server is up.[0m
+[1;90m    len = 2, map size = 231, exec speed = 4792 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000001,orig:seed_10.txt'...[0m
+[1;90m    len = 3, map size = 231, exec speed = 4396 us
+[0m[1;93m[!] [1;97mWARNING: [0mNo new instrumentation output, test case may be useless.[0m
+[1;94m[*] [0mAttempting dry run with 'id:000002,orig:seed_2.txt'...[0m
+[1;90m    len = 2, map size = 217, exec speed = 4138 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000003,orig:seed_3.txt'...[0m
+[1;90m    len = 2, map size = 231, exec speed = 3620 us
+[0m[1;93m[!] [1;97mWARNING: [0mNo new instrumentation output, test case may be useless.[0m
+[1;94m[*] [0mAttempting dry run with 'id:000004,orig:seed_4.txt'...[0m
+[1;90m    len = 2, map size = 231, exec speed = 3941 us
+[0m[1;93m[!] [1;97mWARNING: [0mNo new instrumentation output, test case may be useless.[0m
+[1;94m[*] [0mAttempting dry run with 'id:000005,orig:seed_5.txt'...[0m
+[1;90m    len = 2, map size = 231, exec speed = 4388 us
+[0m[1;93m[!] [1;97mWARNING: [0mNo new instrumentation output, test case may be useless.[0m
+[1;94m[*] [0mAttempting dry run with 'id:000006,orig:seed_6.txt'...[0m
+[1;90m    len = 2, map size = 218, exec speed = 3842 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000007,orig:seed_7.txt'...[0m
+[1;90m    len = 2, map size = 231, exec speed = 3789 us
+[0m[1;93m[!] [1;97mWARNING: [0mNo new instrumentation output, test case may be useless.[0m
+[1;94m[*] [0mAttempting dry run with 'id:000008,orig:seed_8.txt'...[0m
+[1;90m    len = 2, map size = 220, exec speed = 4128 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000009,orig:seed_9.txt'...[0m
+[1;90m    len = 2, map size = 231, exec speed = 5524 us
+[0m[1;93m[!] [1;97mWARNING: [0mNo new instrumentation output, test case may be useless.[0m
+[1;94m[*] [0mAttempting dry run with 'id:000010,orig:seed_trace.txt'...[0m
+[1;90m    len = 7, map size = 231, exec speed = 5361 us
+[0m[1;92m[+] [0mAll test cases processed.[0m
+
+[1;93m[!] [1;97mWARNING: [0m[1;91mSome test cases look useless. Consider using a smaller set.[0m
+[1;92m[+] [0mHere are some useful stats:
+
+[1;90m    Test case count : [0m4 favored, 0 variable, 11 total
+[1;90m       Bitmap range : [0m217 to 231 bits (average: 227.55 bits)
+[1;90m        Exec timing : [0m3620 to 5524 us (average: 4356 us)
+[0m
+[1;92m[+] [0mAll set and ready to roll![0m
+[1;94m[*] [0mEntering queue cycle 1.[0m
+[1;94m[*] [0mFuzzing test case #2 (11 total, 0 uniq crashes found)...[0m
+[1;94m[*] [0mFuzzing test case #3 (13 total, 0 uniq crashes found)...[0m
+[1;94m[*] [0mFuzzing test case #6 (13 total, 0 uniq crashes found)...[0m
+[1;94m[*] [0mFuzzing test case #8 (13 total, 0 uniq crashes found)...[0m
+[1;94m[*] [0mFuzzing test case #10 (13 total, 0 uniq crashes found)...[0m
+[1;94m[*] [0mFuzzing test case #11 (15 total, 1 uniq crashes found)...[0m
+[1;94m[*] [0mFuzzing test case #12 (15 total, 1 uniq crashes found)...[0m
+[1;94m[*] [0mFuzzing test case #15 (16 total, 1 uniq crashes found)...[0m
+[1;94m[*] [0mFuzzing test case #16 (25 total, 1 uniq crashes found)...[0m
+[1;94m[*] [0mFuzzing test case #21 (36 total, 2 uniq crashes found)...[0m
+[1;94m[*] [0mFuzzing test case #22 (39 total, 2 uniq crashes found)...[0m
+[1;94m[*] [0mFuzzing test case #23 (42 total, 2 uniq crashes found)...[0m
+[1;94m[*] [0mFuzzing test case #27 (64 total, 3 uniq crashes found)...[0m
+[1;94m[*] [0mFuzzing test case #31 (69 total, 3 uniq crashes found)...[0m
+[1;94m[*] [0mFuzzing test case #40 (71 total, 3 uniq crashes found)...[0m
+[1;94m[*] [0mFuzzing test case #47 (72 total, 3 uniq crashes found)...[0m
+[1;94m[*] [0mFuzzing test case #49 (72 total, 4 uniq crashes found)...[0m
+[?25h[1;91m
+
++++ Testing aborted by user +++
+[0m[1;92m[+] [0mWe're done here. Have a nice day!
+[0m

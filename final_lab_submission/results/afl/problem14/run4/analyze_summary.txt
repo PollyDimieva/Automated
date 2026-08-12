@@ -1,0 +1,39 @@
+[INFO] getting errors from /results/afl/problem14/run4/findings
+[INFO] running crash_file='/results/afl/problem14/run4/findings/crashes/id:000000,sig:06,src:000016,op:flip4,pos:9'
+[INFO] stderr: Invalid input: 4
+Invalid input: 3
+error_77 Problem14: /results/afl/problem14/run4/Problem14.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_77" at "time=1782681853.58" for content=b'4\n3\n14\n3\n6\xb0\x1a'
+[INFO] running crash_file='/results/afl/problem14/run4/findings/crashes/id:000003,sig:06,src:000016,op:havoc,rep:2'
+[INFO] stderr: Invalid input: 4
+Invalid input: 3
+Invalid input: 3
+error_18 Problem14: /results/afl/problem14/run4/Problem14.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_18" at "time=1782681962.97" for content=b'4\n3\n14\n3\n10\n3\n14\n3\n90\x1a'
+[INFO] running crash_file='/results/afl/problem14/run4/findings/crashes/id:000004,sig:06,src:000022,op:flip4,pos:11'
+[INFO] stderr: Invalid input: 4
+Invalid input: 3
+Invalid input: 3
+error_77 Problem14: /results/afl/problem14/run4/Problem14.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_77" at "time=1782682003.38" for content=b'4\n3\n14\n3\n3\n6\x8a1M\x1a'
+[INFO] running crash_file='/results/afl/problem14/run4/findings/crashes/id:000002,sig:06,src:000016,op:havoc,rep:2'
+[INFO] stderr: Invalid input: 4
+Invalid input: 3
+error_18 Problem14: /results/afl/problem14/run4/Problem14.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_18" at "time=1782681937.29" for content=b'4\n3\n14\n3\n10\n14\n3\n10Z'
+[INFO] running crash_file='/results/afl/problem14/run4/findings/crashes/id:000001,sig:06,src:000016,op:arith8,pos:7,val:+3'
+[INFO] stderr: Invalid input: 4
+Invalid input: 3
+error_41 Problem14: /results/afl/problem14/run4/Problem14.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_41" at "time=1782681859.08" for content=b'4\n3\n14\n6\n10\x1a'
+
+Summary:
+error_18 found in 173.29s
+error_41 found in 95.08s
+error_77 found in 89.58s
+Found 3 unique errors in "/results/afl/problem14/run4/findings"

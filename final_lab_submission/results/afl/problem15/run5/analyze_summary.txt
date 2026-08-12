@@ -1,0 +1,29 @@
+[INFO] getting errors from /results/afl/problem15/run5/findings
+[INFO] running crash_file='/results/afl/problem15/run5/findings/crashes/id:000000,sig:06,src:000044+000061,op:splice,rep:2'
+[INFO] stderr: Invalid input: 14
+Invalid input: 14
+Invalid input: 14
+Invalid input: 1
+Invalid input: 2
+error_87 Problem15: /results/afl/problem15/run5/Problem15.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_87" at "time=1786538933.13" for content=b'4\n2\n14 \n1\t14 \n1\n14 \n1\t4\n2\n14 \n1\t14 \n1\n14 \n@\t14 \n1\t0\n014 \n1\t0\n0'
+[INFO] running crash_file='/results/afl/problem15/run5/findings/crashes/id:000001,sig:06,src:000044+000061,op:splice,rep:2'
+[INFO] stderr: Invalid input: 14
+Invalid input: 1
+error_87 Problem15: /results/afl/problem15/run5/Problem15.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_87" at "time=1786538935.19" for content=b'4\n2\n1\n1\t14 4 \n1\n14 \n1\t1C \n1\t0\n0'
+[INFO] running crash_file='/results/afl/problem15/run5/findings/crashes/id:000002,sig:06,src:000058,op:havoc,rep:2'
+[INFO] stderr: Invalid input: 14
+Invalid input: 14
+Invalid input: 1
+error_8 Problem15: /results/afl/problem15/run5/Problem15.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_8" at "time=1786539013.39" for content=b'4\n\n14\n\n14\n\n14 4\n\n14\n\n14 \n1\t\n5\t\x00\x01'
+
+Summary:
+Coverage: 2.43% bitmap coverage
+error_8 found in 280.39s
+error_87 found in 200.13s
+Found 2 unique errors in "/results/afl/problem15/run5/findings"

@@ -1,0 +1,21 @@
+# source: problem17_restarts_run4_log.txt
+[NEW ERROR] Invalid input: error_53  |  total_errors=1  |  elapsed=0s  |  branches=288  |  restarts=0
+[NEW ERROR] Invalid input: error_69  |  total_errors=2  |  elapsed=0s  |  branches=300  |  restarts=0
+[NEW ERROR] Invalid input: error_66  |  total_errors=3  |  elapsed=0s  |  branches=363  |  restarts=1
+[NEW ERROR] Invalid input: error_61  |  total_errors=4  |  elapsed=0s  |  branches=520  |  restarts=2
+[NEW ERROR] Invalid input: error_2  |  total_errors=5  |  elapsed=0s  |  branches=523  |  restarts=2
+[NEW ERROR] Invalid input: error_25  |  total_errors=6  |  elapsed=1s  |  branches=526  |  restarts=5
+[NEW ERROR] Invalid input: error_11  |  total_errors=7  |  elapsed=1s  |  branches=538  |  restarts=5
+[NEW ERROR] Invalid input: error_96  |  total_errors=8  |  elapsed=1s  |  branches=546  |  restarts=7
+[NEW ERROR] Invalid input: error_79  |  total_errors=9  |  elapsed=2s  |  branches=581  |  restarts=13
+[NEW ERROR] Invalid input: error_97  |  total_errors=10  |  elapsed=2s  |  branches=594  |  restarts=13
+[NEW ERROR] Invalid input: error_99  |  total_errors=11  |  elapsed=2s  |  branches=614  |  restarts=14
+[NEW ERROR] Invalid input: error_46  |  total_errors=12  |  elapsed=4s  |  branches=670  |  restarts=23
+[NEW ERROR] Invalid input: error_0  |  total_errors=13  |  elapsed=5s  |  branches=696  |  restarts=25
+[NEW ERROR] Invalid input: error_23  |  total_errors=14  |  elapsed=7s  |  branches=727  |  restarts=40
+[NEW ERROR] Invalid input: error_35  |  total_errors=15  |  elapsed=7s  |  branches=734  |  restarts=41
+[NEW ERROR] Invalid input: error_72  |  total_errors=16  |  elapsed=11s  |  branches=789  |  restarts=62
+[NEW ERROR] Invalid input: error_37  |  total_errors=17  |  elapsed=19s  |  branches=898  |  restarts=100
+[NEW ERROR] Invalid input: error_50  |  total_errors=18  |  elapsed=25s  |  branches=962  |  restarts=136
+[NEW ERROR] Invalid input: error_86  |  total_errors=19  |  elapsed=28s  |  branches=994  |  restarts=149
+[NEW ERROR] Invalid input: error_78  |  total_errors=20  |  elapsed=36s  |  branches=1002  |  restarts=193

@@ -1,0 +1,16 @@
+[INFO] getting errors from /results/afl/problem15/run4/findings
+[INFO] running crash_file='/results/afl/problem15/run4/findings/crashes/id:000000,sig:06,src:000046+000153,op:splice,rep:2'
+[INFO] stderr: Invalid input: 2
+Invalid input: 1
+error_87 Problem15: /results/afl/problem15/run4/Problem15.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_87" at "time=1786538690.43" for content=b'4\x0b2\n1\n\n1\n4\x0b2\n1\n14\x0b14\x0b2\n10\n1\n?0\nS\n1\n10\n10\n'
+[INFO] running crash_file='/results/afl/problem15/run4/findings/crashes/id:000001,sig:06,src:000046+000153,op:splice,rep:4'
+[INFO] stderr: error_87 Problem15: /results/afl/problem15/run4/Problem15.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_87" at "time=1786538695.49" for content=b'4\x0b2\n1\n\n1\n4\n14\x0b14\x0b2\n10\n1\n \x00\x00\x00\n1\n10\n10\n'
+
+Summary:
+Coverage: 3.75% bitmap coverage
+error_87 found in 270.43s
+Found 1 unique errors in "/results/afl/problem15/run4/findings"

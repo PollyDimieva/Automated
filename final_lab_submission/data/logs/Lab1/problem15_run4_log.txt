@@ -1,0 +1,19 @@
+# source: problem15_run4_log.txt
+=== SUMMARY (Task 2 - Hill Climber) ===
+=== SUMMARY (Task 2 - Hill Climber) ===
+Unique branches visited globally: 1484
+Max unique branches in a single trace: 353
+Trace with max unique branches: [B, L, L, G, M, D, K, D, O, G, N, L, J, O, K, N, F, H, N, K, H, D, B, H, L, A, C, B, B, B]
+Unique errors found: 6
+  Invalid input: error_71
+  Invalid input: error_15
+  Invalid input: error_54
+  Invalid input: error_82
+  Invalid input: error_28
+  Invalid input: error_74
+[NEW ERROR] Invalid input: error_71  |  total unique errors: 1  |  elapsed: 66s  |  total branches: 1136
+[NEW ERROR] Invalid input: error_15  |  total unique errors: 2  |  elapsed: 77s  |  total branches: 1217
+[NEW ERROR] Invalid input: error_54  |  total unique errors: 3  |  elapsed: 82s  |  total branches: 1248
+[NEW ERROR] Invalid input: error_82  |  total unique errors: 4  |  elapsed: 86s  |  total branches: 1260
+[NEW ERROR] Invalid input: error_28  |  total unique errors: 5  |  elapsed: 101s  |  total branches: 1346
+[NEW ERROR] Invalid input: error_74  |  total unique errors: 6  |  elapsed: 296s  |  total branches: 1484

@@ -1,0 +1,47 @@
+[INFO] getting errors from /results/afl/problem17/run2/findings
+[INFO] running crash_file='/results/afl/problem17/run2/findings/crashes/id:000000,sig:06,src:000010,op:havoc,rep:2'
+[INFO] stderr: Invalid input: 4
+error_53 Problem17: /results/afl/problem17/run2/Problem17.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_53" at "time=1786539392.07" for content=b'4\n8\n10+'
+[INFO] running crash_file='/results/afl/problem17/run2/findings/crashes/id:000001,sig:06,src:000012,op:havoc,rep:2'
+[INFO] stderr: error_66 Problem17: /results/afl/problem17/run2/Problem17.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_66" at "time=1786539401.29" for content=b'6\t2\n'
+[INFO] running crash_file='/results/afl/problem17/run2/findings/crashes/id:000002,sig:06,src:000012+000014,op:splice,rep:2'
+[INFO] stderr: Invalid input: 3
+Invalid input: 3
+error_2 Problem17: /results/afl/problem17/run2/Problem17.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_2" at "time=1786539406.28" for content=b'2\n3\n3\n16*'
+[INFO] running crash_file='/results/afl/problem17/run2/findings/crashes/id:000003,sig:06,src:000012+000014,op:splice,rep:2'
+[INFO] stderr: error_61 Problem17: /results/afl/problem17/run2/Problem17.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_61" at "time=1786539407.18" for content=b'2\n7\n3*'
+[INFO] running crash_file='/results/afl/problem17/run2/findings/crashes/id:000004,sig:06,src:000018+000020,op:splice,rep:4'
+[INFO] stderr: Invalid input: 5
+error_11 Problem17: /results/afl/problem17/run2/Problem17.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_11" at "time=1786539428.32" for content=b'8\n5\n3\n\n10*0\n3\n3\n1\n3\x083\n\n10*0*'
+[INFO] running crash_file='/results/afl/problem17/run2/findings/crashes/id:000005,sig:06,src:000024+000032,op:splice,rep:16'
+[INFO] stderr: Invalid input: 3
+Invalid input: 3
+error_23 Problem17: /results/afl/problem17/run2/Problem17.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_23" at "time=1786539448.04" for content=b'2\n5\n\n3\n3\n18\n3\n3\nV\n\n3\n?\x7f\xff\xe8\xff3\x1333\n53\n3\n\n3\x18\x18\x18\x18\x18\x18\x18'
+[INFO] running crash_file='/results/afl/problem17/run2/findings/crashes/id:000006,sig:06,src:000038+000049,op:splice,rep:4'
+[INFO] stderr: Invalid input: 5
+error_96 Problem17: /results/afl/problem17/run2/Problem17.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_96" at "time=1786539532.33" for content=b'6\n5\n\n6\n5\n\n \n3\xff\xff\xff\xff \n3\xff\xff\xff\xff'
+
+Summary:
+Coverage: 1.19% bitmap coverage
+error_11 found in 50.32s
+error_2 found in 28.28s
+error_23 found in 70.04s
+error_53 found in 14.07s
+error_61 found in 29.18s
+error_66 found in 23.29s
+error_96 found in 154.33s
+Found 7 unique errors in "/results/afl/problem17/run2/findings"

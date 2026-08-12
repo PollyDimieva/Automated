@@ -1,0 +1,27 @@
+# source: problem14_run3_log.txt
+=== SUMMARY (Task 2 - Hill Climber) ===
+=== SUMMARY (Task 2 - Hill Climber) ===
+Unique branches visited globally: 721
+Max unique branches in a single trace: 296
+Trace with max unique branches: [A, N, D, C, L, J, A, D, A, C, K, J, N, L, I, K, M, I, F, J, D, G, A, N, G, G, D, L, F, G]
+Unique errors found: 12
+  Invalid input: error_41
+  Invalid input: error_18
+  Invalid input: error_77
+  Invalid input: error_28
+  Invalid input: error_73
+  Invalid input: error_60
+  Invalid input: error_36
+  Invalid input: error_15
+[NEW ERROR] Invalid input: error_41  |  total unique errors: 1  |  elapsed: 0s  |  total branches: 166
+[NEW ERROR] Invalid input: error_18  |  total unique errors: 2  |  elapsed: 0s  |  total branches: 169
+[NEW ERROR] Invalid input: error_77  |  total unique errors: 3  |  elapsed: 0s  |  total branches: 189
+[NEW ERROR] Invalid input: error_28  |  total unique errors: 4  |  elapsed: 2s  |  total branches: 299
+[NEW ERROR] Invalid input: error_73  |  total unique errors: 5  |  elapsed: 2s  |  total branches: 301
+[NEW ERROR] Invalid input: error_60  |  total unique errors: 6  |  elapsed: 4s  |  total branches: 315
+[NEW ERROR] Invalid input: error_36  |  total unique errors: 7  |  elapsed: 5s  |  total branches: 356
+[NEW ERROR] Invalid input: error_15  |  total unique errors: 8  |  elapsed: 5s  |  total branches: 385
+[NEW ERROR] Invalid input: error_4  |  total unique errors: 9  |  elapsed: 7s  |  total branches: 420
+[NEW ERROR] Invalid input: error_25  |  total unique errors: 10  |  elapsed: 8s  |  total branches: 428
+[NEW ERROR] Invalid input: error_76  |  total unique errors: 11  |  elapsed: 13s  |  total branches: 453
+[NEW ERROR] Invalid input: error_59  |  total unique errors: 12  |  elapsed: 94s  |  total branches: 645

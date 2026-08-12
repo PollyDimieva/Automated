@@ -1,0 +1,35 @@
+[INFO] getting errors from /results/afl/problem11/run2/findings
+[INFO] running crash_file='/results/afl/problem11/run2/findings/crashes/id:000002,sig:06,src:000015,op:flip2,pos:2'
+[INFO] stderr: error_62 Problem11: /results/afl/problem11/run2/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_62" at "time=1782676564.26" for content=b'6\n1\x0f'
+[INFO] running crash_file='/results/afl/problem11/run2/findings/crashes/id:000000,sig:06,src:000013,op:arith8,pos:2,val:+6'
+[INFO] stderr: error_60 Problem11: /results/afl/problem11/run2/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_60" at "time=1782676397.91" for content=b'2\n8\x0f'
+[INFO] running crash_file='/results/afl/problem11/run2/findings/crashes/id:000005,sig:06,src:000020,op:flip2,pos:9'
+[INFO] stderr: error_74 Problem11: /results/afl/problem11/run2/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_74" at "time=1782676614.38" for content=b'2\n\n\n9\n\n\n\n5\x0e\n'
+[INFO] running crash_file='/results/afl/problem11/run2/findings/crashes/id:000003,sig:06,src:000017,op:flip1,pos:2'
+[INFO] stderr: error_95 Problem11: /results/afl/problem11/run2/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_95" at "time=1782676571.47" for content=b'5\n3\x0f'
+[INFO] running crash_file='/results/afl/problem11/run2/findings/crashes/id:000001,sig:06,src:000014,op:havoc,rep:4'
+[INFO] stderr: Invalid input: 1
+Invalid input: 1
+error_60 Problem11: /results/afl/problem11/run2/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_60" at "time=1782676443.58" for content=b'2\n1\n\n1\n\n8\n8\xfa\n'
+[INFO] running crash_file='/results/afl/problem11/run2/findings/crashes/id:000004,sig:06,src:000018,op:arith8,pos:5,val:-5'
+[INFO] stderr: error_0 Problem11: /results/afl/problem11/run2/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_0" at "time=1782676587.81" for content=b'2\n6\n\n4\x0e\n'
+
+Summary:
+error_0 found in 242.81s
+error_60 found in 52.91s
+error_62 found in 219.26s
+error_74 found in 269.38s
+error_95 found in 226.47s
+Found 5 unique errors in "/results/afl/problem11/run2/findings"

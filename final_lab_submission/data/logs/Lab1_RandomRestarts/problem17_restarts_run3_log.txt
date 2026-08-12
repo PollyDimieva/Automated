@@ -1,0 +1,44 @@
+# source: problem17_restarts_run3_log.txt
+=== SUMMARY (Task 3 - Hill Climber + Random Restarts) ===
+=== SUMMARY (Task 3 - Hill Climber + Random Restarts) ===
+Elapsed time (s):              300
+Total restarts triggered:      1608
+Stagnation threshold (N):      100
+Unique branches visited:       1503
+Max branches in a single trace:245
+Unique errors found:           29
+  Invalid input: error_2
+  Invalid input: error_69
+  Invalid input: error_53
+  Invalid input: error_66
+  Invalid input: error_0
+  Invalid input: error_25
+[NEW ERROR] Invalid input: error_2  |  total_errors=1  |  elapsed=0s  |  branches=198  |  restarts=0
+[NEW ERROR] Invalid input: error_69  |  total_errors=2  |  elapsed=0s  |  branches=292  |  restarts=2
+[NEW ERROR] Invalid input: error_53  |  total_errors=3  |  elapsed=0s  |  branches=377  |  restarts=5
+[NEW ERROR] Invalid input: error_66  |  total_errors=4  |  elapsed=2s  |  branches=412  |  restarts=11
+[NEW ERROR] Invalid input: error_0  |  total_errors=5  |  elapsed=2s  |  branches=436  |  restarts=12
+[NEW ERROR] Invalid input: error_25  |  total_errors=6  |  elapsed=3s  |  branches=454  |  restarts=17
+[NEW ERROR] Invalid input: error_11  |  total_errors=7  |  elapsed=3s  |  branches=523  |  restarts=18
+[NEW ERROR] Invalid input: error_56  |  total_errors=8  |  elapsed=4s  |  branches=546  |  restarts=22
+[NEW ERROR] Invalid input: error_78  |  total_errors=9  |  elapsed=5s  |  branches=549  |  restarts=28
+[NEW ERROR] Invalid input: error_99  |  total_errors=10  |  elapsed=7s  |  branches=637  |  restarts=39
+[NEW ERROR] Invalid input: error_37  |  total_errors=11  |  elapsed=8s  |  branches=655  |  restarts=42
+[NEW ERROR] Invalid input: error_96  |  total_errors=12  |  elapsed=8s  |  branches=657  |  restarts=44
+[NEW ERROR] Invalid input: error_35  |  total_errors=13  |  elapsed=9s  |  branches=671  |  restarts=49
+[NEW ERROR] Invalid input: error_86  |  total_errors=14  |  elapsed=9s  |  branches=682  |  restarts=49
+[NEW ERROR] Invalid input: error_46  |  total_errors=15  |  elapsed=10s  |  branches=712  |  restarts=54
+[NEW ERROR] Invalid input: error_97  |  total_errors=16  |  elapsed=10s  |  branches=748  |  restarts=54
+[NEW ERROR] Invalid input: error_63  |  total_errors=17  |  elapsed=15s  |  branches=848  |  restarts=83
+[NEW ERROR] Invalid input: error_50  |  total_errors=18  |  elapsed=16s  |  branches=859  |  restarts=86
+[NEW ERROR] Invalid input: error_23  |  total_errors=19  |  elapsed=19s  |  branches=921  |  restarts=102
+[NEW ERROR] Invalid input: error_61  |  total_errors=20  |  elapsed=24s  |  branches=943  |  restarts=130
+[NEW ERROR] Invalid input: error_72  |  total_errors=21  |  elapsed=25s  |  branches=967  |  restarts=139
+[NEW ERROR] Invalid input: error_79  |  total_errors=22  |  elapsed=55s  |  branches=1106  |  restarts=301
+[NEW ERROR] Invalid input: error_12  |  total_errors=23  |  elapsed=88s  |  branches=1164  |  restarts=479
+[NEW ERROR] Invalid input: error_51  |  total_errors=24  |  elapsed=104s  |  branches=1239  |  restarts=559
+[NEW ERROR] Invalid input: error_22  |  total_errors=25  |  elapsed=112s  |  branches=1257  |  restarts=603
+[NEW ERROR] Invalid input: error_76  |  total_errors=26  |  elapsed=115s  |  branches=1278  |  restarts=618
+[NEW ERROR] Invalid input: error_85  |  total_errors=27  |  elapsed=172s  |  branches=1389  |  restarts=926
+[NEW ERROR] Invalid input: error_95  |  total_errors=28  |  elapsed=208s  |  branches=1417  |  restarts=1120
+[NEW ERROR] Invalid input: error_19  |  total_errors=29  |  elapsed=253s  |  branches=1461  |  restarts=1365

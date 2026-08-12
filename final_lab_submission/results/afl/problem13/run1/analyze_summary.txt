@@ -1,0 +1,34 @@
+[INFO] getting errors from /results/afl/problem13/run1/findings
+[INFO] running crash_file='/results/afl/problem13/run1/findings/crashes/id:000004,sig:06,src:000019,op:flip2,pos:0'
+[INFO] stderr: Invalid input: 3
+error_34 Problem13: /results/afl/problem13/run1/Problem13.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_34" at "time=1782679487.28" for content=b'8\n3\n2\xf0\n'
+[INFO] running crash_file='/results/afl/problem13/run1/findings/crashes/id:000002,sig:06,src:000012,op:arith8,pos:2,val:-6'
+[INFO] stderr: error_34 Problem13: /results/afl/problem13/run1/Problem13.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_34" at "time=1782679479.70" for content=b'8\n2\n'
+[INFO] running crash_file='/results/afl/problem13/run1/findings/crashes/id:000000,sig:06,src:000010,op:havoc,rep:2'
+[INFO] stderr: Invalid input: 4
+Invalid input: 10
+Invalid input: 3
+error_71 Problem13: /results/afl/problem13/run1/Problem13.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_71" at "time=1782679449.99" for content=b'4\n3\n10\n4\n3\n1"\n'
+[INFO] running crash_file='/results/afl/problem13/run1/findings/crashes/id:000003,sig:06,src:000012,op:havoc,rep:2'
+[INFO] stderr: error_10 Problem13: /results/afl/problem13/run1/Problem13.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_10" at "time=1782679486.08" for content=b'8\n8\n\n8\n88\n'
+[INFO] running crash_file='/results/afl/problem13/run1/findings/crashes/id:000001,sig:06,src:000010,op:havoc,rep:2'
+[INFO] stderr: Invalid input: 4
+Invalid input: 1
+Invalid input: 3
+error_71 Problem13: /results/afl/problem13/run1/Problem13.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_71" at "time=1782679474.12" for content=b'4\n3\n1\n\n4\n3\n1\n\n'
+
+Summary:
+error_10 found in 137.08s
+error_34 found in 130.70s
+error_71 found in 100.99s
+Found 3 unique errors in "/results/afl/problem13/run1/findings"

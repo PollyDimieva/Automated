@@ -1,0 +1,33 @@
+# source: problem11_random_run5_log.txt
+=== SUMMARY (Task 1 - Random Fuzzer) ===
+=== SUMMARY (Task 1 - Random Fuzzer) ===
+Unique branches visited globally: 306
+Max unique branches in a single trace: 170
+Trace with max unique branches: [F, J, F, F, J, E, H, J, I]
+Unique errors found: 18
+  Invalid input: error_60
+  Invalid input: error_62
+  Invalid input: error_48
+  Invalid input: error_95
+  Invalid input: error_93
+  Invalid input: error_0
+  Invalid input: error_9
+  Invalid input: error_94
+[NEW ERROR] Invalid input: error_60  |  total unique errors: 1  |  elapsed: 0s  |  total branches: 136
+[NEW ERROR] Invalid input: error_62  |  total unique errors: 2  |  elapsed: 0s  |  total branches: 150
+[NEW ERROR] Invalid input: error_48  |  total unique errors: 3  |  elapsed: 0s  |  total branches: 159
+[NEW ERROR] Invalid input: error_95  |  total unique errors: 4  |  elapsed: 0s  |  total branches: 172
+[NEW ERROR] Invalid input: error_93  |  total unique errors: 5  |  elapsed: 0s  |  total branches: 181
+[NEW ERROR] Invalid input: error_0  |  total unique errors: 6  |  elapsed: 0s  |  total branches: 201
+[NEW ERROR] Invalid input: error_9  |  total unique errors: 7  |  elapsed: 0s  |  total branches: 203
+[NEW ERROR] Invalid input: error_94  |  total unique errors: 8  |  elapsed: 0s  |  total branches: 230
+[NEW ERROR] Invalid input: error_26  |  total unique errors: 9  |  elapsed: 0s  |  total branches: 246
+[NEW ERROR] Invalid input: error_82  |  total unique errors: 10  |  elapsed: 0s  |  total branches: 262
+[NEW ERROR] Invalid input: error_74  |  total unique errors: 11  |  elapsed: 0s  |  total branches: 275
+[NEW ERROR] Invalid input: error_24  |  total unique errors: 12  |  elapsed: 0s  |  total branches: 278
+[NEW ERROR] Invalid input: error_91  |  total unique errors: 13  |  elapsed: 0s  |  total branches: 280
+[NEW ERROR] Invalid input: error_75  |  total unique errors: 14  |  elapsed: 0s  |  total branches: 286
+[NEW ERROR] Invalid input: error_39  |  total unique errors: 15  |  elapsed: 1s  |  total branches: 293
+[NEW ERROR] Invalid input: error_42  |  total unique errors: 16  |  elapsed: 1s  |  total branches: 300
+[NEW ERROR] Invalid input: error_52  |  total unique errors: 17  |  elapsed: 2s  |  total branches: 302
+[NEW ERROR] Invalid input: error_13  |  total unique errors: 18  |  elapsed: 42s  |  total branches: 306

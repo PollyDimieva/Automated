@@ -1,0 +1,7 @@
+# source: problem15_run3_log.txt
+=== SUMMARY (Task 2 - Hill Climber) ===
+=== SUMMARY (Task 2 - Hill Climber) ===
+Unique branches visited globally: 1305
+Max unique branches in a single trace: 371
+Trace with max unique branches: [F, I, F, A, K, K, B, C, O, L, B, O, H, E, L, I, G, B, K, B, C, G, H, K, F, H, N, L, F, D]
+Unique errors found: 0

@@ -1,0 +1,33 @@
+# source: problem11_restarts_run5_log.txt
+=== SUMMARY (Task 3 - Hill Climber + Random Restarts) ===
+=== SUMMARY (Task 3 - Hill Climber + Random Restarts) ===
+Elapsed time (s):              300
+Total restarts triggered:      1730
+Stagnation threshold (N):      100
+Unique branches visited:       305
+Max branches in a single trace:161
+Unique errors found:           18
+  Invalid input: error_62
+  Invalid input: error_74
+  Invalid input: error_60
+  Invalid input: error_48
+  Invalid input: error_0
+  Invalid input: error_75
+[NEW ERROR] Invalid input: error_62  |  total_errors=1  |  elapsed=0s  |  branches=143  |  restarts=1
+[NEW ERROR] Invalid input: error_74  |  total_errors=2  |  elapsed=0s  |  branches=167  |  restarts=1
+[NEW ERROR] Invalid input: error_60  |  total_errors=3  |  elapsed=0s  |  branches=170  |  restarts=1
+[NEW ERROR] Invalid input: error_48  |  total_errors=4  |  elapsed=0s  |  branches=181  |  restarts=1
+[NEW ERROR] Invalid input: error_0  |  total_errors=5  |  elapsed=0s  |  branches=184  |  restarts=2
+[NEW ERROR] Invalid input: error_75  |  total_errors=6  |  elapsed=0s  |  branches=199  |  restarts=2
+[NEW ERROR] Invalid input: error_93  |  total_errors=7  |  elapsed=0s  |  branches=207  |  restarts=2
+[NEW ERROR] Invalid input: error_95  |  total_errors=8  |  elapsed=0s  |  branches=212  |  restarts=4
+[NEW ERROR] Invalid input: error_9  |  total_errors=9  |  elapsed=1s  |  branches=219  |  restarts=7
+[NEW ERROR] Invalid input: error_24  |  total_errors=10  |  elapsed=3s  |  branches=237  |  restarts=28
+[NEW ERROR] Invalid input: error_91  |  total_errors=11  |  elapsed=4s  |  branches=253  |  restarts=36
+[NEW ERROR] Invalid input: error_52  |  total_errors=12  |  elapsed=5s  |  branches=261  |  restarts=39
+[NEW ERROR] Invalid input: error_94  |  total_errors=13  |  elapsed=5s  |  branches=266  |  restarts=41
+[NEW ERROR] Invalid input: error_82  |  total_errors=14  |  elapsed=6s  |  branches=270  |  restarts=49
+[NEW ERROR] Invalid input: error_26  |  total_errors=15  |  elapsed=7s  |  branches=272  |  restarts=54
+[NEW ERROR] Invalid input: error_42  |  total_errors=16  |  elapsed=39s  |  branches=294  |  restarts=287
+[NEW ERROR] Invalid input: error_39  |  total_errors=17  |  elapsed=74s  |  branches=298  |  restarts=541
+[NEW ERROR] Invalid input: error_13  |  total_errors=18  |  elapsed=236s  |  branches=305  |  restarts=1423

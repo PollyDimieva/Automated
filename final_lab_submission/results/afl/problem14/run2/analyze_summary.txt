@@ -1,0 +1,10 @@
+[INFO] getting errors from /results/afl/problem14/run2/findings
+[INFO] running crash_file='/results/afl/problem14/run2/findings/crashes/id:000000,sig:06,src:000015,op:flip4,pos:5'
+[INFO] stderr: Invalid input: 4
+error_41 Problem14: /results/afl/problem14/run2/Problem14.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_41" at "time=1782681302.12" for content=b'4\n14\n6\xb0\x13'
+
+Summary:
+error_41 found in 143.12s
+Found 1 unique errors in "/results/afl/problem14/run2/findings"

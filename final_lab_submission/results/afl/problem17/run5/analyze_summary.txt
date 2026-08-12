@@ -1,0 +1,28 @@
+[INFO] getting errors from /results/afl/problem17/run5/findings
+[INFO] running crash_file='/results/afl/problem17/run5/findings/crashes/id:000000,sig:06,src:000011,op:havoc,rep:8'
+[INFO] stderr: error_66 Problem17: /results/afl/problem17/run5/Problem17.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_66" at "time=1786540020.00" for content=b'6\n2\x01\x00\n'
+[INFO] running crash_file='/results/afl/problem17/run5/findings/crashes/id:000001,sig:06,src:000016,op:havoc,rep:2'
+[INFO] stderr: Invalid input: 5
+error_66 Problem17: /results/afl/problem17/run5/Problem17.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_66" at "time=1786540074.22" for content=b'\n6\n\n5\n2\n6\n\n5\n\n'
+[INFO] running crash_file='/results/afl/problem17/run5/findings/crashes/id:000002,sig:06,src:000025+000042,op:splice,rep:2'
+[INFO] stderr: Invalid input: 6
+Invalid input: 6
+error_96 Problem17: /results/afl/problem17/run5/Problem17.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_96" at "time=1786540201.28" for content=b'6\n6\n6\n\n6\n5\xfc6\n6\x066\n6\n66\n6\x066\n6\n6\x06'
+[INFO] running crash_file='/results/afl/problem17/run5/findings/crashes/id:000003,sig:06,src:000027,op:havoc,rep:2'
+[INFO] stderr: Invalid input: 2
+error_61 Problem17: /results/afl/problem17/run5/Problem17.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_61" at "time=1786540216.81" for content=b'2\n7\n2\n3\n\n5\xf1\n\n5\xf1\n'
+
+Summary:
+Coverage: 1.10% bitmap coverage
+error_61 found in 223.81s
+error_66 found in 27.00s
+error_96 found in 208.28s
+Found 3 unique errors in "/results/afl/problem17/run5/findings"

@@ -1,0 +1,15 @@
+# source: problem14_restarts_run1_log.txt
+=== SUMMARY (Task 3 - Hill Climber + Random Restarts) ===
+=== SUMMARY (Task 3 - Hill Climber + Random Restarts) ===
+Elapsed time (s):              300
+Total restarts triggered:      1580
+Stagnation threshold (N):      100
+Unique branches visited:       238
+Max branches in a single trace:201
+Unique errors found:           3
+  Invalid input: error_41
+  Invalid input: error_77
+  Invalid input: error_18
+[NEW ERROR] Invalid input: error_41  |  total_errors=1  |  elapsed=0s  |  branches=141  |  restarts=0
+[NEW ERROR] Invalid input: error_77  |  total_errors=2  |  elapsed=1s  |  branches=158  |  restarts=8
+[NEW ERROR] Invalid input: error_18  |  total_errors=3  |  elapsed=12s  |  branches=183  |  restarts=62

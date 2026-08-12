@@ -1,0 +1,37 @@
+[INFO] getting errors from /results/afl/problem17/run3/findings
+[INFO] running crash_file='/results/afl/problem17/run3/findings/crashes/id:000000,sig:06,src:000013+000015,op:splice,rep:2'
+[INFO] stderr: error_11 Problem17: /results/afl/problem17/run3/Problem17.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_11" at "time=1786539720.60" for content=b'8\n3\n10\n'
+[INFO] running crash_file='/results/afl/problem17/run3/findings/crashes/id:000001,sig:06,src:000024,op:havoc,rep:4'
+[INFO] stderr: error_53 Problem17: /results/afl/problem17/run3/Problem17.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_53" at "time=1786539777.82" for content=b'8\n10\n\x1c\n\n\n\n\n\n\n\n\n\n\n\n\x18\n'
+[INFO] running crash_file='/results/afl/problem17/run3/findings/crashes/id:000002,sig:06,src:000026,op:havoc,rep:2'
+[INFO] stderr: error_66 Problem17: /results/afl/problem17/run3/Problem17.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_66" at "time=1786539852.30" for content=b'6\n2\xf718'
+[INFO] running crash_file='/results/afl/problem17/run3/findings/crashes/id:000003,sig:06,src:000026,op:havoc,rep:2'
+[INFO] stderr: Invalid input: 3
+error_66 Problem17: /results/afl/problem17/run3/Problem17.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_66" at "time=1786539867.77" for content=b'6\n3\n2\x0e'
+[INFO] running crash_file='/results/afl/problem17/run3/findings/crashes/id:000004,sig:06,src:000026,op:havoc,rep:2'
+[INFO] stderr: error_37 Problem17: /results/afl/problem17/run3/Problem17.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_37" at "time=1786539886.59" for content=b'6\n6\n3\n3\n18\n'
+[INFO] running crash_file='/results/afl/problem17/run3/findings/crashes/id:000005,sig:06,src:000026+000035,op:splice,rep:2'
+[INFO] stderr: Invalid input: 18
+Invalid input: 8
+error_78 Problem17: /results/afl/problem17/run3/Problem17.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_78" at "time=1786539913.62" for content=b'8\n18\n18\n8\n\n11\n8\n18\n8\n\n18\n8'
+
+Summary:
+Coverage: 1.02% bitmap coverage
+error_11 found in 34.60s
+error_37 found in 200.59s
+error_53 found in 91.82s
+error_66 found in 166.30s
+error_78 found in 227.62s
+Found 5 unique errors in "/results/afl/problem17/run3/findings"

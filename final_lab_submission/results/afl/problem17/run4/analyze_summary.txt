@@ -1,0 +1,31 @@
+[INFO] getting errors from /results/afl/problem17/run4/findings
+[INFO] running crash_file='/results/afl/problem17/run4/findings/crashes/id:000000,sig:06,src:000010,op:havoc,rep:2'
+[INFO] stderr: Invalid input: 4
+error_53 Problem17: /results/afl/problem17/run4/Problem17.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_53" at "time=1786539701.54" for content=b'4\n8\n10\x01'
+[INFO] running crash_file='/results/afl/problem17/run4/findings/crashes/id:000001,sig:06,src:000016+000023,op:splice,rep:2'
+[INFO] stderr: error_53 Problem17: /results/afl/problem17/run4/Problem17.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_53" at "time=1786539797.41" for content=b'8\n \n10\n'
+[INFO] running crash_file='/results/afl/problem17/run4/findings/crashes/id:000002,sig:06,src:000023,op:havoc,rep:2'
+[INFO] stderr: error_69 Problem17: /results/afl/problem17/run4/Problem17.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_69" at "time=1786539828.16" for content=b'20\n9\n \n2'
+[INFO] running crash_file='/results/afl/problem17/run4/findings/crashes/id:000003,sig:06,src:000047+000068,op:splice,rep:2'
+[INFO] stderr: Invalid input: 3
+error_66 Problem17: /results/afl/problem17/run4/Problem17.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_66" at "time=1786539959.34" for content=b'3+6+2+6\x0b+6+2+2'
+[INFO] running crash_file='/results/afl/problem17/run4/findings/crashes/id:000004,sig:06,src:000049+000034,op:splice,rep:8'
+[INFO] stderr: error_23 Problem17: /results/afl/problem17/run4/Problem17.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_23" at "time=1786539982.87" for content=b'2\n\n5\n\n18\n\xfc\x7f12\x00'
+
+Summary:
+Coverage: 1.15% bitmap coverage
+error_23 found in 296.87s
+error_53 found in 15.54s
+error_66 found in 273.34s
+error_69 found in 142.16s
+Found 4 unique errors in "/results/afl/problem17/run4/findings"

@@ -1,0 +1,57 @@
+[INFO] getting errors from /results/afl/problem11/run1/findings
+[INFO] running crash_file='/results/afl/problem11/run1/findings/crashes/id:000006,sig:06,src:000024,op:flip2,pos:6'
+[INFO] stderr: Invalid input: 5
+error_48 Problem11: /results/afl/problem11/run1/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_48" at "time=1782676173.99" for content=b'5\n9\n5\n6\x16'
+[INFO] running crash_file='/results/afl/problem11/run1/findings/crashes/id:000009,sig:06,src:000028,op:flip2,pos:6'
+[INFO] stderr: error_48 Problem11: /results/afl/problem11/run1/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_48" at "time=1782676335.03" for content=b'5\n9\n4\n6\x16'
+[INFO] running crash_file='/results/afl/problem11/run1/findings/crashes/id:000003,sig:06,src:000016,op:havoc,rep:2'
+[INFO] stderr: Invalid input: 2
+error_60 Problem11: /results/afl/problem11/run1/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_60" at "time=1782676133.48" for content=b'2\n2\n8\xc5'
+[INFO] running crash_file='/results/afl/problem11/run1/findings/crashes/id:000010,sig:06,src:000028,op:arith8,pos:0,val:-3'
+[INFO] stderr: error_74 Problem11: /results/afl/problem11/run1/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_74" at "time=1782676335.73" for content=b'2\n9\n4\n5\x16'
+[INFO] running crash_file='/results/afl/problem11/run1/findings/crashes/id:000007,sig:06,src:000024,op:arith8,pos:0,val:-3'
+[INFO] stderr: error_74 Problem11: /results/afl/problem11/run1/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_74" at "time=1782676174.64" for content=b'2\n9\n5\n5\x16'
+[INFO] running crash_file='/results/afl/problem11/run1/findings/crashes/id:000002,sig:06,src:000015,op:flip1,pos:2'
+[INFO] stderr: error_62 Problem11: /results/afl/problem11/run1/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_62" at "time=1782676118.00" for content=b'6\n1\xe9'
+[INFO] running crash_file='/results/afl/problem11/run1/findings/crashes/id:000001,sig:06,src:000014,op:flip2,pos:2'
+[INFO] stderr: error_95 Problem11: /results/afl/problem11/run1/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_95" at "time=1782676097.81" for content=b'5\n3\n'
+[INFO] running crash_file='/results/afl/problem11/run1/findings/crashes/id:000000,sig:06,src:000012,op:arith8,pos:2,val:+6'
+[INFO] stderr: error_60 Problem11: /results/afl/problem11/run1/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_60" at "time=1782676090.85" for content=b'2\n8\xc5'
+[INFO] running crash_file='/results/afl/problem11/run1/findings/crashes/id:000004,sig:06,src:000019,op:flip2,pos:4'
+[INFO] stderr: Invalid input: 5
+error_95 Problem11: /results/afl/problem11/run1/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_95" at "time=1782676156.13" for content=b'5\n5\n3\n5\x16'
+[INFO] running crash_file='/results/afl/problem11/run1/findings/crashes/id:000008,sig:06,src:000024,op:havoc,rep:4'
+[INFO] stderr: Invalid input: 1
+error_95 Problem11: /results/afl/problem11/run1/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_95" at "time=1782676223.76" for content=b'1\n5\n3\x16'
+[INFO] running crash_file='/results/afl/problem11/run1/findings/crashes/id:000005,sig:06,src:000024,op:flip2,pos:4'
+[INFO] stderr: error_48 Problem11: /results/afl/problem11/run1/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_48" at "time=1782676173.87" for content=b'5\n9\n6\n5\x16'
+
+Summary:
+error_48 found in 129.87s
+error_60 found in 46.85s
+error_62 found in 74.00s
+error_74 found in 130.64s
+error_95 found in 53.81s
+Found 5 unique errors in "/results/afl/problem11/run1/findings"

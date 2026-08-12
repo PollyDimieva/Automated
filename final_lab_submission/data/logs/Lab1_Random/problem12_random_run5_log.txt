@@ -1,0 +1,7 @@
+# source: problem12_random_run5_log.txt
+=== SUMMARY (Task 1 - Random Fuzzer) ===
+=== SUMMARY (Task 1 - Random Fuzzer) ===
+Unique branches visited globally: 242
+Max unique branches in a single trace: 169
+Trace with max unique branches: [E, G, G, I, I, G, A, J, H, E]
+Unique errors found: 0

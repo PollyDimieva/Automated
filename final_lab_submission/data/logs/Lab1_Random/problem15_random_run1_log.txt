@@ -1,0 +1,52 @@
+# source: problem15_random_run1_log.txt
+=== SUMMARY (Task 1 - Random Fuzzer) ===
+=== SUMMARY (Task 1 - Random Fuzzer) ===
+Unique branches visited globally: 2061
+Max unique branches in a single trace: 235
+Trace with max unique branches: [D, N, G, I, J, I, M, C, D, I]
+Unique errors found: 37
+  Invalid input: error_24
+  Invalid input: error_46
+  Invalid input: error_44
+  Invalid input: error_35
+  Invalid input: error_15
+  Invalid input: error_9
+  Invalid input: error_4
+  Invalid input: error_54
+[NEW ERROR] Invalid input: error_24  |  total unique errors: 1  |  elapsed: 2s  |  total branches: 1036
+[NEW ERROR] Invalid input: error_46  |  total unique errors: 2  |  elapsed: 3s  |  total branches: 1064
+[NEW ERROR] Invalid input: error_44  |  total unique errors: 3  |  elapsed: 4s  |  total branches: 1165
+[NEW ERROR] Invalid input: error_35  |  total unique errors: 4  |  elapsed: 5s  |  total branches: 1192
+[NEW ERROR] Invalid input: error_15  |  total unique errors: 5  |  elapsed: 11s  |  total branches: 1403
+[NEW ERROR] Invalid input: error_9  |  total unique errors: 6  |  elapsed: 19s  |  total branches: 1584
+[NEW ERROR] Invalid input: error_4  |  total unique errors: 7  |  elapsed: 21s  |  total branches: 1596
+[NEW ERROR] Invalid input: error_54  |  total unique errors: 8  |  elapsed: 22s  |  total branches: 1622
+[NEW ERROR] Invalid input: error_88  |  total unique errors: 9  |  elapsed: 25s  |  total branches: 1651
+[NEW ERROR] Invalid input: error_71  |  total unique errors: 10  |  elapsed: 36s  |  total branches: 1706
+[NEW ERROR] Invalid input: error_82  |  total unique errors: 11  |  elapsed: 37s  |  total branches: 1719
+[NEW ERROR] Invalid input: error_31  |  total unique errors: 12  |  elapsed: 52s  |  total branches: 1765
+[NEW ERROR] Invalid input: error_78  |  total unique errors: 13  |  elapsed: 63s  |  total branches: 1811
+[NEW ERROR] Invalid input: error_38  |  total unique errors: 14  |  elapsed: 63s  |  total branches: 1813
+[NEW ERROR] Invalid input: error_76  |  total unique errors: 15  |  elapsed: 71s  |  total branches: 1837
+[NEW ERROR] Invalid input: error_7  |  total unique errors: 16  |  elapsed: 87s  |  total branches: 1856
+[NEW ERROR] Invalid input: error_12  |  total unique errors: 17  |  elapsed: 96s  |  total branches: 1878
+[NEW ERROR] Invalid input: error_49  |  total unique errors: 18  |  elapsed: 114s  |  total branches: 1905
+[NEW ERROR] Invalid input: error_21  |  total unique errors: 19  |  elapsed: 116s  |  total branches: 1908
+[NEW ERROR] Invalid input: error_34  |  total unique errors: 20  |  elapsed: 132s  |  total branches: 1926
+[NEW ERROR] Invalid input: error_8  |  total unique errors: 21  |  elapsed: 136s  |  total branches: 1934
+[NEW ERROR] Invalid input: error_94  |  total unique errors: 22  |  elapsed: 136s  |  total branches: 1936
+[NEW ERROR] Invalid input: error_95  |  total unique errors: 23  |  elapsed: 148s  |  total branches: 1952
+[NEW ERROR] Invalid input: error_28  |  total unique errors: 24  |  elapsed: 152s  |  total branches: 1956
+[NEW ERROR] Invalid input: error_87  |  total unique errors: 25  |  elapsed: 155s  |  total branches: 1960
+[NEW ERROR] Invalid input: error_20  |  total unique errors: 26  |  elapsed: 172s  |  total branches: 1976
+[NEW ERROR] Invalid input: error_84  |  total unique errors: 27  |  elapsed: 210s  |  total branches: 2003
+[NEW ERROR] Invalid input: error_25  |  total unique errors: 28  |  elapsed: 226s  |  total branches: 2012
+[NEW ERROR] Invalid input: error_60  |  total unique errors: 29  |  elapsed: 230s  |  total branches: 2016
+[NEW ERROR] Invalid input: error_80  |  total unique errors: 30  |  elapsed: 239s  |  total branches: 2020
+[NEW ERROR] Invalid input: error_72  |  total unique errors: 31  |  elapsed: 255s  |  total branches: 2030
+[NEW ERROR] Invalid input: error_64  |  total unique errors: 32  |  elapsed: 256s  |  total branches: 2032
+[NEW ERROR] Invalid input: error_33  |  total unique errors: 33  |  elapsed: 258s  |  total branches: 2035
+[NEW ERROR] Invalid input: error_27  |  total unique errors: 34  |  elapsed: 259s  |  total branches: 2037
+[NEW ERROR] Invalid input: error_16  |  total unique errors: 35  |  elapsed: 265s  |  total branches: 2039
+[NEW ERROR] Invalid input: error_74  |  total unique errors: 36  |  elapsed: 269s  |  total branches: 2046
+[NEW ERROR] Invalid input: error_93  |  total unique errors: 37  |  elapsed: 297s  |  total branches: 2058

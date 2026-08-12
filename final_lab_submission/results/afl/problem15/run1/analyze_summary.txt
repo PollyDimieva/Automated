@@ -1,0 +1,4 @@
+[INFO] getting errors from /results/afl/problem15/run1/findings
+
+Summary:
+Found 0 unique errors in "/results/afl/problem15/run1/findings"

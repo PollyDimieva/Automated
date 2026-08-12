@@ -1,0 +1,19 @@
+[INFO] getting errors from /results/afl/problem14/run3/findings
+[INFO] running crash_file='/results/afl/problem14/run3/findings/crashes/id:000002,sig:06,src:000018,op:flip1,pos:5'
+[INFO] stderr: error_77 Problem14: /results/afl/problem14/run3/Problem14.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_77" at "time=1782681586.25" for content=b'14\n3\n6'
+[INFO] running crash_file='/results/afl/problem14/run3/findings/crashes/id:000001,sig:06,src:000016,op:flip1,pos:5'
+[INFO] stderr: Invalid input: 4
+error_41 Problem14: /results/afl/problem14/run3/Problem14.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_41" at "time=1782681562.34" for content=b'14\n4\n6'
+[INFO] running crash_file='/results/afl/problem14/run3/findings/crashes/id:000000,sig:06,src:000014,op:flip1,pos:3'
+[INFO] stderr: error_41 Problem14: /results/afl/problem14/run3/Problem14.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_41" at "time=1782681517.18" for content=b'14\n6'
+
+Summary:
+error_41 found in 56.18s
+error_77 found in 125.25s
+Found 2 unique errors in "/results/afl/problem14/run3/findings"

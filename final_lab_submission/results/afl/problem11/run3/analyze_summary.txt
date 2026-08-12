@@ -1,0 +1,39 @@
+[INFO] getting errors from /results/afl/problem11/run3/findings
+[INFO] running crash_file='/results/afl/problem11/run3/findings/crashes/id:000005,sig:06,src:000024,op:havoc,rep:4'
+[INFO] stderr: Invalid input: 2
+error_60 Problem11: /results/afl/problem11/run3/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_60" at "time=1782676890.51" for content=b'2\n2\n8\x11'
+[INFO] running crash_file='/results/afl/problem11/run3/findings/crashes/id:000004,sig:06,src:000024,op:flip2,pos:4'
+[INFO] stderr: error_0 Problem11: /results/afl/problem11/run3/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_0" at "time=1782676877.62" for content=b'2\n6\n4\n'
+[INFO] running crash_file='/results/afl/problem11/run3/findings/crashes/id:000006,sig:06,src:000024,op:havoc,rep:2'
+[INFO] stderr: Invalid input: 2
+error_0 Problem11: /results/afl/problem11/run3/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_0" at "time=1782676909.39" for content=b'2\n6\n2\n\n4\n2\n'
+[INFO] running crash_file='/results/afl/problem11/run3/findings/crashes/id:000000,sig:06,src:000012,op:arith8,pos:2,val:+6'
+[INFO] stderr: error_60 Problem11: /results/afl/problem11/run3/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_60" at "time=1782676704.17" for content=b'2\n8\n'
+[INFO] running crash_file='/results/afl/problem11/run3/findings/crashes/id:000003,sig:06,src:000015,op:flip2,pos:2'
+[INFO] stderr: error_95 Problem11: /results/afl/problem11/run3/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_95" at "time=1782676852.90" for content=b'5\n3\x0b'
+[INFO] running crash_file='/results/afl/problem11/run3/findings/crashes/id:000001,sig:06,src:000012,op:havoc,rep:4'
+[INFO] stderr: Invalid input: 3
+error_95 Problem11: /results/afl/problem11/run3/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_95" at "time=1782676731.82" for content=b'3\n5\n3\n2\n'
+[INFO] running crash_file='/results/afl/problem11/run3/findings/crashes/id:000002,sig:06,src:000012,op:havoc,rep:2'
+[INFO] stderr: error_62 Problem11: /results/afl/problem11/run3/Problem11.c:8: __VERIFIER_error: Assertion `0' failed.
+
+[INFO] Found: "error_62" at "time=1782676767.24" for content=b'6\n1\xfe'
+
+Summary:
+error_0 found in 231.62s
+error_60 found in 58.17s
+error_62 found in 121.24s
+error_95 found in 85.82s
+Found 4 unique errors in "/results/afl/problem11/run3/findings"
