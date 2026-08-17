@@ -263,7 +263,7 @@ def main():
     rows += collect_fuzz("hill_climber", "data/logs/Lab1", ["problem{p}_run{run}_log.txt"])
     rows += collect_fuzz("random_fuzzer", "data/logs/Lab1_Random", ["problem{p}_random_run{run}_log.txt"])
     rows += collect_fuzz("hill_restarts", "data/logs/Lab1_RandomRestarts", ["problem{p}_restarts_run{run}_log.txt"])
-    rows += collect_concolic_lab2()
+    rows += collect_concolic()
     rows += collect_afl()
 
     out = ROOT / "results" / "analysis"

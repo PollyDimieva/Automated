@@ -116,6 +116,8 @@ public class ConcolicExecutionLab {
                         c.mkBVXOR(c.mkInt2BV(32, left_var), c.mkInt2BV(32, right_var)), true));
             case "==":
                 return new MyVar(c.mkEq(left_var, right_var));
+            case "!=":
+                return new MyVar(c.mkDistinct(left_var, right_var));
             case "<=":
                 return new MyVar(c.mkLe(left_var, right_var));
             case "<":
@@ -148,24 +150,26 @@ public class ConcolicExecutionLab {
         Context c = PathTracker.ctx;
         BoolExpr cond = (BoolExpr) condition.z3var;
 
-        BoolExpr taken = value ? cond : c.mkNot(cond);
-        PathTracker.addToBranches(taken);
         String branchId = line_nr + ":" + value;
         String oppositeId = line_nr + ":" + !value;
         visitedBranches.add(branchId);
 
-        if (perRunTriedOpposite.contains(oppositeId)) {
-            return;
+        // Query the opposite branch BEFORE adding the taken branch to the path
+        // constraint, so the solver does not see a contradiction.
+        if (!perRunTriedOpposite.contains(oppositeId)) {
+            perRunTriedOpposite.add(oppositeId);
+            BoolExpr opposite = value ? c.mkNot(cond) : cond;
+            Status status = PathTracker.solve(opposite, false);
+            if (status == Status.SATISFIABLE) {
+                satisfiableBranches.add(oppositeId);
+            } else if (status == Status.UNSATISFIABLE) {
+                unsatisfiableBranches.add(oppositeId);
+            }
         }
-        perRunTriedOpposite.add(oppositeId);
 
-        BoolExpr opposite = value ? c.mkNot(cond) : cond;
-        Status status = PathTracker.solve(opposite, false);
-        if (status == Status.SATISFIABLE) {
-            satisfiableBranches.add(oppositeId);
-        } else if (status == Status.UNSATISFIABLE) {
-            unsatisfiableBranches.add(oppositeId);
-        }
+        // Now record the taken branch in the path constraint.
+        BoolExpr taken = value ? cond : c.mkNot(cond);
+        PathTracker.addToBranches(taken);
     }
 
     static String sanitizeInput(String raw) {
