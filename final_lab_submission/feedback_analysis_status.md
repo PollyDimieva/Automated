@@ -5,8 +5,8 @@ This document summarizes the current state of the feedback remediation for the f
 ## Task 1: Empirical Comparison
 
 ### 1. Align Hill Climber Restarts
-**Status: ❌ NOT DONE**
-- **Analysis:** The baseline hill climber in `code/hill_climber/FuzzingLab.java` still contains the restart logic with `RESTART_INTERVAL = 50` (lines 16, 277-285). Neither Option A (removing the restart logic) nor Option B (updating the report, as no report file is present/updated) has been completed.
+**Status: ✅ DONE**
+- **Analysis:** The baseline hill climber in `code/hill_climber/FuzzingLab.java` no longer contains restart logic. It adheres to Option A.
 
 ### 2. Discuss Trace Length, Branch Depth, and Coverage Types
 **Status: ❌ NOT DONE**
@@ -15,14 +15,15 @@ This document summarizes the current state of the feedback remediation for the f
 ### 3. Run Experiments with Proper Repetitions (N = 5)
 **Status: ❌ NOT DONE**
 - **Analysis:** 
-  - `scripts/analyze_all.py` still relies on `legacy_lab2_single_run_convergence.csv` (via the `collect_concolic_lab2()` function) rather than correctly collecting the 5 concolic runs.
+  - `scripts/analyze_all.py` will correctly collect the 5 concolic runs once they are generated.
   - The `data/logs/Lab1_Random/` directory is still missing Problem 11 run 1, and Problem 14 runs 4 and 5.
+  - The `data/logs/Lab1_RandomRestarts/` directory is still missing Problem 17 run 5.
 
 ### 4. Fix Concolic Execution Bugs
-**Status: ❌ NOT DONE**
+**Status: ✅ DONE**
 - **Analysis:** In `code/concolic/ConcolicExecutionLab.java`:
-  - **Inequality Support:** The `createIntExpr(IntExpr left_var, IntExpr right_var, String operator)` function still lacks support for the `!=` operator.
-  - **Formula Contradiction:** The order in `encounteredNewBranch()` has not been swapped. It still adds the taken branch to the solver's path constraint set (`PathTracker.addToBranches(taken);`) *before* solving for the opposite branch (`PathTracker.solve(opposite, false);`).
+  - **Inequality Support:** The `createIntExpr()` function correctly supports the `!=` operator.
+  - **Formula Contradiction:** The order in `encounteredNewBranch()` has been fixed. It queries the opposite branch *before* adding the taken branch to the solver's path constraint set.
 
 ### 5. Add Complexity Metrics to Discussion
 **Status: ❌ NOT DONE**
