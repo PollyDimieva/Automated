@@ -5,6 +5,8 @@ set -euo pipefail
 source "$(dirname "$0")/config.env.sh"
 RUN="$FINAL_LAB_ROOT/scripts/run_fuzzer_experiments.sh"
 
+mkdir -p "$LAB_HILL" "$LAB_RANDOM" "$LAB_RESTARTS"
+
 sync_code() {
   cp "$FINAL_LAB_ROOT/code/hill_climber/FuzzingLab.java" "$LAB_HILL/FuzzingLab.java"
   cp "$FINAL_LAB_ROOT/code/random_fuzzer/FuzzingLab.java" "$LAB_RANDOM/FuzzingLab.java"

@@ -18,13 +18,16 @@ Set `JAVA_INSTRUMENTATION_ROOT` in `scripts/config.env.sh` if needed (default: `
 
 ## Run experiments
 
-### Task 1 and Task 3 (Java fuzzers)
+Run this command from the `final_lab_submission/` directory:
 
 ```bash
 ./scripts/run_all_experiments.sh
 ```
 
-This runs hill climber, random fuzzer, and hill climber with random restarts. Logs are written to `Lab1/`, `Lab1_Random/`, and `Lab1_RandomRestarts/`.
+This runs the Java fuzzers for all three experiment configurations. The most recent collected logs are in `results/Logs_FuzzingLab/`; the complete archive is `../Logs_FuzzingLab.zip`.
+
+- `Lab1/` and `Lab1_Random/` contain the experiments for Task 1 in the assignment description.
+- `Lab1_RandomRestarts/` contains Task 3, **Improving One Testing Technique**.
 
 ### Task 1 (concolic execution)
 
@@ -65,7 +68,8 @@ Outputs:
 | `code/random_fuzzer/` | Random fuzzer (Task 1) |
 | `code/hill_restarts/` | Hill climber + random restarts (Task 3) |
 | `code/concolic/` | Concolic execution (Task 1) |
-| `data/logs/` | Raw experiment log files used in the report |
+| `data/logs/` | Older raw experiment log files used in the report |
+| `results/Logs_FuzzingLab/` | Most recent collected experiment logs |
 | `results/analysis/` | Parsed CSV summaries |
 | `results/afl/` | AFL outputs (`analyze_summary.txt` per run) |
 | `results/concolic/` | Concolic convergence data |
