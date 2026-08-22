@@ -13,6 +13,7 @@ public class FuzzingLab {
     static boolean isFinished = false;
 
     static final int NUM_MUTATIONS = 20;
+    static final int RESTART_INTERVAL = 50;
     static final int MAX_TRACE_LENGTH = 30;
     static final int MIN_TRACE_LENGTH = 1;
 
@@ -269,6 +270,16 @@ public class FuzzingLab {
     static List<String> hillClimberNextTrace(String[] symbols) {
         if (hillClimberTrace == null) {
             hillClimberTrace    = generateRandomTrace(symbols);
+            hillClimberDistance = Double.MAX_VALUE;
+            stepsWithoutImprovement = 0;
+        }
+
+        if (stepsWithoutImprovement >= RESTART_INTERVAL) {
+            if (!bestTraceForMaxBranches.isEmpty() && r.nextBoolean()) {
+                hillClimberTrace = new ArrayList<>(bestTraceForMaxBranches);
+            } else {
+                hillClimberTrace = generateRandomTrace(symbols);
+            }
             hillClimberDistance = Double.MAX_VALUE;
             stepsWithoutImprovement = 0;
         }
