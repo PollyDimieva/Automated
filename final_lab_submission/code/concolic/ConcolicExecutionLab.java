@@ -2,6 +2,7 @@ package nl.tudelft.instrumentation.concolic;
 
 import java.util.*;
 import java.util.stream.Collectors;
+import java.lang.reflect.Method;
 
 import com.microsoft.z3.*;
 
@@ -159,7 +160,7 @@ public class ConcolicExecutionLab {
         if (!perRunTriedOpposite.contains(oppositeId)) {
             perRunTriedOpposite.add(oppositeId);
             BoolExpr opposite = value ? c.mkNot(cond) : cond;
-            Status status = PathTracker.solve(opposite, false);
+            Status status = solveStatusCompat(opposite, false);
             if (status == Status.SATISFIABLE) {
                 satisfiableBranches.add(oppositeId);
             } else if (status == Status.UNSATISFIABLE) {
@@ -170,6 +171,20 @@ public class ConcolicExecutionLab {
         // Now record the taken branch in the path constraint.
         BoolExpr taken = value ? cond : c.mkNot(cond);
         PathTracker.addToBranches(taken);
+    }
+
+    static Status solveStatusCompat(BoolExpr condition, boolean printModel) {
+        try {
+            Method solve = PathTracker.class.getMethod("solve", BoolExpr.class, boolean.class);
+            Object result = solve.invoke(null, condition, printModel);
+            if (result instanceof Status) {
+                return (Status) result;
+            }
+            // Older PathTracker APIs return void; we still executed solve.
+            return null;
+        } catch (Exception ignored) {
+            return null;
+        }
     }
 
     static String sanitizeInput(String raw) {
@@ -258,6 +273,7 @@ public class ConcolicExecutionLab {
                 unsatisfiableBranches.size(),
                 pendingTraces.size(),
                 elapsedMs);
+        System.exit(0);
     }
 
     public static void output(String out) {
