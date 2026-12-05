@@ -13,6 +13,14 @@ OUT_ROOT="${OUT_ROOT:-/results/afl}"
 
 mkdir -p "$OUT_ROOT"
 
+seed_upper_for_problem() {
+  local pid="$1"
+  case "$pid" in
+    17) echo 20 ;;
+    *)  echo 10 ;;
+  esac
+}
+
 rers_c_source() {
   local pid="$1"
   local candidates=(
@@ -85,10 +93,12 @@ run_afl_once() {
   rm -rf "$findings"/*
   rm -f "$bin" "$compile_log" "$probe_log" "$afl_log"
 
-  for i in $(seq 1 10); do
+  local seed_max
+  seed_max="$(seed_upper_for_problem "$pid")"
+  for i in $(seq 1 "$seed_max"); do
     printf '%s\n' "$i" > "$tests/seed_${i}.txt"
   done
-  printf '4\n3\n10\n' > "$tests/seed_trace.txt"
+  printf '4\n3\n%s\n' "$seed_max" > "$tests/seed_trace.txt"
 
   local source_path
   if ! source_path="$(rers_c_source "$pid")"; then

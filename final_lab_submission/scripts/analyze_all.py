@@ -77,8 +77,8 @@ def parse_afl_summary(path: Path):
     if m:
         coverage = float(m.group(1))
     else:
-        # fallback: read the underlying AFL stats if available in the sibling directory
-        stats_path = path.parent / "fuzzer_stats"
+        # fallback: read the underlying AFL stats in run/findings/fuzzer_stats
+        stats_path = path.parent / "findings" / "fuzzer_stats"
         if stats_path.exists():
             stats_text = stats_path.read_text(encoding="utf-8", errors="replace")
             m2 = re.search(r"bitmap_cvg\s+:\s+([0-9]+(?:\.[0-9]+)?)%", stats_text)
@@ -202,7 +202,7 @@ def collect_afl():
                 "technique": "afl",
                 "problem": p,
                 "run": int(rm.group(1)),
-                "branches": "",
+                "branches": parsed.get("branches", ""),
                 "unique_errors": parsed["errors"],
                 "log_file": str(summary.relative_to(ROOT)),
             })
@@ -224,9 +224,17 @@ def write_stats(rows: List[dict], out_dir: Path):
         key = (r["technique"], r["problem"])
         by_key.setdefault(key, []).append(r)
 
+    def parse_numeric(value):
+        if value is None or value == "":
+            return None
+        try:
+            return float(value)
+        except (TypeError, ValueError):
+            return None
+
     for (technique, problem), items in sorted(by_key.items()):
         errs = [int(x["unique_errors"]) for x in items]
-        brs = [int(x["branches"]) for x in items if str(x["branches"]).isdigit()]
+        brs = [v for v in (parse_numeric(x["branches"]) for x in items) if v is not None]
         stats_rows.append({
             "technique": technique,
             "problem": problem,
@@ -252,10 +260,10 @@ def write_stats(rows: List[dict], out_dir: Path):
 
 def main():
     rows = []
-    rows += collect_fuzz("hill_climber", "Lab1", ["problem{p}_run{run}_log.txt"])
-    rows += collect_fuzz("random_fuzzer", "Lab1_Random", ["problem{p}_random_run{run}_log.txt"])
-    rows += collect_fuzz("hill_restarts", "Lab1_RandomRestarts", ["problem{p}_restarts_run{run}_log.txt"])
-    rows += collect_concolic_lab2()
+    rows += collect_fuzz("hill_climber", "data/logs/Lab1", ["problem{p}_run{run}_log.txt"])
+    rows += collect_fuzz("random_fuzzer", "data/logs/Lab1_Random", ["problem{p}_random_run{run}_log.txt"])
+    rows += collect_fuzz("hill_restarts", "data/logs/Lab1_RandomRestarts", ["problem{p}_restarts_run{run}_log.txt"])
+    rows += collect_concolic()
     rows += collect_afl()
 
     out = ROOT / "results" / "analysis"

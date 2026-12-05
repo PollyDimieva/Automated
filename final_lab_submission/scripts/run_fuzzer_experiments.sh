@@ -23,7 +23,7 @@ fi
 
 compile_fuzzer() {
   local problem="$1"
-  rm -f FuzzingLab.java FuzzingLab.class FuzzingLab\$1.class 2>/dev/null || true
+  rm -f FuzzingLab.class FuzzingLab\$1.class 2>/dev/null || true
   mkdir -p nl/tudelft/instrumentation/fuzzing
 
   if [[ -f FuzzingLab.java ]]; then

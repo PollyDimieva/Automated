@@ -1,0 +1,16 @@
+16.902	error_64
+17.002	error_64
+17.004	error_64
+22.200	error_64
+147.587	error_72
+147.594	error_72
+147.596	error_72
+147.597	error_72
+147.598	error_72
+155.991	error_28
+155.994	error_28
+160.348	error_28
+160.350	error_28
+160.351	error_28
+162.831	error_64
+302.836	CONCOLIC_SUMMARY branches=1172 errors=3 sat_branches=0 unsat_branches=0 queued_traces=13447 elapsed_ms=300308

@@ -284,6 +284,7 @@ public class FuzzingLab {
             stepsWithoutImprovement = 0;
         }
 
+
         List<String> bestMutation       = null;
         double       bestMutationDist   = Double.MAX_VALUE;
 
